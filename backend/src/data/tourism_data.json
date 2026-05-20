@@ -1,0 +1,452 @@
+{
+  "cities": [
+    {
+      "id": "tashkent",
+      "name": "Toshkent",
+      "country": "Uzbekistan",
+      "description": "O'zbekistonning poytaxti, zamonaviy va qadimiy madaniyat uyg'unlashgan shahar",
+      "best_season": ["aprel", "may", "sentabr", "oktabr"],
+      "language": "O'zbek, Rus",
+      "currency": "UZS (1 USD ≈ 12,500 UZS)",
+      "timezone": "GMT+5"
+    },
+    {
+      "id": "samarkand",
+      "name": "Samarqand",
+      "country": "Uzbekistan",
+      "description": "Buyuk Ipak yo'lining markazi, UNESCO meros shahri",
+      "best_season": ["mart", "may", "sentabr", "noyabr"],
+      "language": "O'zbek, Tojik",
+      "currency": "UZS",
+      "timezone": "GMT+5"
+    },
+    {
+      "id": "bukhara",
+      "name": "Buxoro",
+      "country": "Uzbekistan",
+      "description": "Islom madaniyatining qadimiy markazi, 2500 yillik tarix",
+      "best_season": ["mart", "aprel", "oktabr", "noyabr"],
+      "language": "O'zbek",
+      "currency": "UZS",
+      "timezone": "GMT+5"
+    },
+    {
+      "id": "khiva",
+      "name": "Xiva",
+      "country": "Uzbekistan",
+      "description": "Ochiq osmon ostidagi muzey — Ichan Qal'a",
+      "best_season": ["aprel", "may", "sentabr", "oktabr"],
+      "language": "O'zbek, Xorazmcha",
+      "currency": "UZS",
+      "timezone": "GMT+5"
+    }
+  ],
+  "attractions": [
+    {
+      "id": "sam_001",
+      "city": "samarkand",
+      "name": "Registon",
+      "category": "historical",
+      "visit_duration_hours": 2.5,
+      "best_time": "morning",
+      "description": "Uchta ulug'vor madrasa — O'rta Osiyoning eng chiroyli ansambli. UNESCO Jahon merosi.",
+      "price_uzs": 50000,
+      "price_usd": 4,
+      "tags": ["UNESCO", "must-see", "photography", "architecture"],
+      "open_hours": "09:00 - 19:00",
+      "tips": "Ertalab 9da boring — oldin ham chiroyli, ham odamsiz"
+    },
+    {
+      "id": "sam_002",
+      "city": "samarkand",
+      "name": "Shah-i-Zinda",
+      "category": "historical",
+      "visit_duration_hours": 1.5,
+      "best_time": "morning",
+      "description": "XIV-XV asr mozorlar kompleksi — ko'k kashtali naqshlar bilan mashhur",
+      "price_uzs": 40000,
+      "price_usd": 3,
+      "tags": ["UNESCO", "religious", "photography"],
+      "open_hours": "08:00 - 18:00",
+      "tips": "Bosh yoping, skromno kiyining"
+    },
+    {
+      "id": "sam_003",
+      "city": "samarkand",
+      "name": "Bibi-Xonim Masjidi",
+      "category": "historical",
+      "visit_duration_hours": 1,
+      "best_time": "afternoon",
+      "description": "Temur buyurtmasi bilan qurilgan ulkan masjid",
+      "price_uzs": 30000,
+      "price_usd": 2.5,
+      "tags": ["historical", "architecture"],
+      "open_hours": "09:00 - 18:00",
+      "tips": "Bibi-Xonim bozori yonida — birga boring"
+    },
+    {
+      "id": "sam_004",
+      "city": "samarkand",
+      "name": "Afrosiyob Muzeyi",
+      "category": "museum",
+      "visit_duration_hours": 1.5,
+      "best_time": "afternoon",
+      "description": "Qadimgi Samarqand — Afrosiyob shahri tarixi. Noyob freskalar.",
+      "price_uzs": 35000,
+      "price_usd": 3,
+      "tags": ["museum", "history"],
+      "open_hours": "09:00 - 17:00",
+      "tips": "Gid bilan boring, tushuntirib beradi"
+    },
+    {
+      "id": "sam_005",
+      "city": "samarkand",
+      "name": "Ulug'bek Rasadxonasi",
+      "category": "historical",
+      "visit_duration_hours": 1,
+      "best_time": "morning",
+      "description": "XV asrda qurilgan astronomiya observatoriyasi",
+      "price_uzs": 25000,
+      "price_usd": 2,
+      "tags": ["science", "history"],
+      "open_hours": "09:00 - 18:00",
+      "tips": "Kichik lekin qiziqarli — 1 soat yetadi"
+    },
+    {
+      "id": "tash_001",
+      "city": "tashkent",
+      "name": "Xast Imom Majmuasi",
+      "category": "religious",
+      "visit_duration_hours": 1.5,
+      "best_time": "morning",
+      "description": "Toshkentning asosiy diniy markazi, qadimgi Qur'on nusxasi saqlanadi",
+      "price_uzs": 0,
+      "price_usd": 0,
+      "tags": ["religious", "free", "must-see"],
+      "open_hours": "08:00 - 18:00",
+      "tips": "Bepul kirish, lekin qo'shimcha muzey uchun to'lov bor"
+    },
+    {
+      "id": "tash_002",
+      "city": "tashkent",
+      "name": "Chorsu Bozori",
+      "category": "market",
+      "visit_duration_hours": 2,
+      "best_time": "morning",
+      "description": "Toshkentning eng katta va qadimiy bozori — rang-barang savdo markazi",
+      "price_uzs": 0,
+      "price_usd": 0,
+      "tags": ["local", "shopping", "food", "photography"],
+      "open_hours": "06:00 - 18:00",
+      "tips": "Ertalab 8-10 da boring — eng gavjum va serhosil"
+    },
+    {
+      "id": "tash_003",
+      "city": "tashkent",
+      "name": "O'zbekiston Tarixi Davlat Muzeyi",
+      "category": "museum",
+      "visit_duration_hours": 2,
+      "best_time": "afternoon",
+      "description": "Markaziy Osiyo tarixi bo'yicha eng katta to'plam",
+      "price_uzs": 30000,
+      "price_usd": 2.5,
+      "tags": ["museum", "history"],
+      "open_hours": "10:00 - 17:00",
+      "tips": "Audio-gid bor — ingliz tilida"
+    },
+    {
+      "id": "bux_001",
+      "city": "bukhara",
+      "name": "Ark Qal'asi",
+      "category": "historical",
+      "visit_duration_hours": 2,
+      "best_time": "morning",
+      "description": "V asrdan buyon turgan qadimgi qal'a — Buxoro amirlarining saroyi",
+      "price_uzs": 40000,
+      "price_usd": 3,
+      "tags": ["UNESCO", "historical", "must-see"],
+      "open_hours": "09:00 - 18:00",
+      "tips": "Quyoshdan saqlaning — soya kam"
+    },
+    {
+      "id": "bux_002",
+      "city": "bukhara",
+      "name": "Kalon Minorasi",
+      "category": "historical",
+      "visit_duration_hours": 1,
+      "best_time": "any",
+      "description": "XII asrda qurilgan 47 metrli minora — Buxoroning ramzi",
+      "price_uzs": 20000,
+      "price_usd": 1.5,
+      "tags": ["UNESCO", "photography", "landmark"],
+      "open_hours": "09:00 - 19:00",
+      "tips": "Kechqurun yoritilgan — juda chiroyli foto chiqadi"
+    },
+    {
+      "id": "khv_001",
+      "city": "khiva",
+      "name": "Ichan Qal'a",
+      "category": "historical",
+      "visit_duration_hours": 4,
+      "best_time": "morning",
+      "description": "Butun shahar — UNESCO merosi. Devor ichidagi qadimiy shahar.",
+      "price_uzs": 120000,
+      "price_usd": 10,
+      "tags": ["UNESCO", "must-see", "photography", "full-day"],
+      "open_hours": "08:00 - 20:00",
+      "tips": "Bitta chipta bilan hamma joyga kirish — $10 ga arziydi"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "hotel_sam_001",
+      "city": "samarkand",
+      "name": "Platan Hotel",
+      "category": "budget",
+      "price_per_night_usd": 20,
+      "rating": 4.1,
+      "amenities": ["wifi", "breakfast_included", "city_center"],
+      "distance_to_center": "5 daqiqa piyoda",
+      "description": "Qulay va arzon — backpacker uchun ideal"
+    },
+    {
+      "id": "hotel_sam_002",
+      "city": "samarkand",
+      "name": "Antica B&B",
+      "category": "mid",
+      "price_per_night_usd": 45,
+      "rating": 4.5,
+      "amenities": ["wifi", "breakfast_included", "garden", "ac"],
+      "distance_to_center": "Registon yonida",
+      "description": "Milliy uslubda bezatilgan, mehribon xo'jayinlar"
+    },
+    {
+      "id": "hotel_sam_003",
+      "city": "samarkand",
+      "name": "Silk Road Samarkand",
+      "category": "luxury",
+      "price_per_night_usd": 150,
+      "rating": 4.8,
+      "amenities": ["wifi", "breakfast", "pool", "spa", "restaurant"],
+      "distance_to_center": "10 daqiqa",
+      "description": "Eng yaxshi mehmonxona — to'y/tadbirlar uchun ham"
+    },
+    {
+      "id": "hotel_tash_001",
+      "city": "tashkent",
+      "name": "Mirzo Hotel",
+      "category": "budget",
+      "price_per_night_usd": 25,
+      "rating": 4,
+      "amenities": ["wifi", "metro_nearby"],
+      "distance_to_center": "Metro bilan 15 daqiqa",
+      "description": "Toza, qulay — tezkor joylashish"
+    },
+    {
+      "id": "hotel_tash_002",
+      "city": "tashkent",
+      "name": "Hyatt Regency Tashkent",
+      "category": "luxury",
+      "price_per_night_usd": 180,
+      "rating": 4.9,
+      "amenities": ["wifi", "pool", "gym", "restaurant", "spa"],
+      "distance_to_center": "Shahar markazida",
+      "description": "5 yulduzli mehmonxona — biznes sayohatchilar uchun"
+    },
+    {
+      "id": "hotel_bux_001",
+      "city": "bukhara",
+      "name": "Minzifa Boutique Hotel",
+      "category": "mid",
+      "price_per_night_usd": 55,
+      "rating": 4.7,
+      "amenities": ["wifi", "breakfast", "rooftop", "traditional_decor"],
+      "distance_to_center": "Kalon yonida",
+      "description": "Tom ustida nonushta — Buxoro manzarasi bilan"
+    },
+    {
+      "id": "hotel_khv_001",
+      "city": "khiva",
+      "name": "Orient Star Khiva",
+      "category": "mid",
+      "price_per_night_usd": 65,
+      "rating": 4.6,
+      "amenities": ["wifi", "breakfast", "traditional", "inside_ichan_qala"],
+      "distance_to_center": "Ichan Qal'a ichida",
+      "description": "Qal'a ichida yashash — noyob tajriba"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest_sam_001",
+      "city": "samarkand",
+      "name": "Plov Centre Samarqand",
+      "cuisine": "uzbek",
+      "price_range": "budget",
+      "avg_price_usd": 5,
+      "must_try": ["samarqand oshi", "shashlik", "non", "mastava"],
+      "rating": 4.6,
+      "open_hours": "11:00 - 15:00",
+      "tips": "Plov tushda tayyorlanadi — 15:00 dan keyin tugaydi!"
+    },
+    {
+      "id": "rest_sam_002",
+      "city": "samarkand",
+      "name": "Bibi-Xonim Restaurant",
+      "cuisine": "uzbek",
+      "price_range": "mid",
+      "avg_price_usd": 12,
+      "must_try": ["dimlama", "lag'mon", "somsa", "shurpa"],
+      "rating": 4.4,
+      "open_hours": "10:00 - 22:00",
+      "tips": "Ochiq havo maydonchasida o'tiring — manzara zo'r"
+    },
+    {
+      "id": "rest_tash_001",
+      "city": "tashkent",
+      "name": "Besh Qozon",
+      "cuisine": "uzbek",
+      "price_range": "mid",
+      "avg_price_usd": 10,
+      "must_try": ["toshkent oshi", "tandir kabob", "chuchvara"],
+      "rating": 4.5,
+      "open_hours": "11:00 - 23:00",
+      "tips": "Katta porsiyalar — bitta buyurtma 2 kishiga yetadi"
+    },
+    {
+      "id": "rest_tash_002",
+      "city": "tashkent",
+      "name": "Caravan Restaurant",
+      "cuisine": "uzbek_fusion",
+      "price_range": "mid",
+      "avg_price_usd": 15,
+      "must_try": ["plov", "shashlik", "national_salads"],
+      "rating": 4.7,
+      "open_hours": "12:00 - 23:00",
+      "tips": "Turistlar uchun qulay — inglizcha menyu bor"
+    },
+    {
+      "id": "rest_bux_001",
+      "city": "bukhara",
+      "name": "Lyabi-Hauz Restaurant",
+      "cuisine": "uzbek",
+      "price_range": "mid",
+      "avg_price_usd": 12,
+      "must_try": ["buxoro oshi", "qovurdoq", "halim"],
+      "rating": 4.5,
+      "open_hours": "10:00 - 22:00",
+      "tips": "Hovuz yonida — kechki ovqat uchun ideal atmosfera"
+    }
+  ],
+  "cultural_tips": [
+    {
+      "city": "all",
+      "category": "dress_code",
+      "tips": [
+        "Masjid va muqaddas joylarda bosh yoping (ayollar)",
+        "Yelka va tizzani yoping",
+        "Sandal kiyib masjidga kirmang"
+      ]
+    },
+    {
+      "city": "all",
+      "category": "food_etiquette",
+      "tips": [
+        "Non (bread) muqaddas — yerga tashlamang",
+        "Choy to'la quyilmaydi — bu hurmat belgisi",
+        "Mehmon bo'lsangiz hamma narsadan tatib ko'ring"
+      ]
+    },
+    {
+      "city": "all",
+      "category": "shopping",
+      "tips": [
+        "Bozorda savdolashish odatiy — 30-50% chegirma so'rang",
+        "Ipak mahsulotlar — eng yaxshi sovg'a",
+        "Suzani (kashtado'zlik) — noyob O'zbek suvenir"
+      ]
+    },
+    {
+      "city": "all",
+      "category": "transport",
+      "tips": [
+        "Taksi: Yandex.Taxi yoki Uber ishlatish qulay",
+        "Shaharlararo: poezd (Afrosiyob tez poezd) yoki avtobus",
+        "Toshkent-Samarqand: Afrosiyob 2 soat, $15-20"
+      ]
+    },
+    {
+      "city": "samarkand",
+      "category": "local_tips",
+      "tips": [
+        "Registon kechasi yoritiladi — ko'ring!",
+        "Payshanba bozori — eng katta bozor",
+        "Samarqand non — butun O'zbekistonda mashhur, olib keting"
+      ]
+    },
+    {
+      "city": "bukhara",
+      "category": "local_tips",
+      "tips": [
+        "Lyabi-Hauz — kechki sayr uchun eng yaxshi joy",
+        "Ipak va zardo'zi mahsulotlari bu yerda arzonroq",
+        "Kechqurun shahar deraza yoritiladi — ajoyib atmosfera"
+      ]
+    }
+  ],
+  "transport": [
+    {
+      "from": "tashkent",
+      "to": "samarkand",
+      "options": [
+        {
+          "type": "train_fast",
+          "name": "Afrosiyob",
+          "duration": "2 soat 10 daqiqa",
+          "price_usd": 15,
+          "frequency": "Kuniga 5-6 marta"
+        },
+        {
+          "type": "shared_taxi",
+          "name": "Marshrutka/Taksi",
+          "duration": "3.5 soat",
+          "price_usd": 8,
+          "frequency": "Doimo"
+        }
+      ]
+    },
+    {
+      "from": "samarkand",
+      "to": "bukhara",
+      "options": [
+        {
+          "type": "train_fast",
+          "name": "Afrosiyob",
+          "duration": "1 soat 40 daqiqa",
+          "price_usd": 12,
+          "frequency": "Kuniga 3-4 marta"
+        }
+      ]
+    },
+    {
+      "from": "tashkent",
+      "to": "khiva",
+      "options": [
+        {
+          "type": "flight",
+          "name": "Uzbekistan Airways",
+          "duration": "1 soat 20 daqiqa",
+          "price_usd": 60,
+          "frequency": "Kuniga 2 marta"
+        },
+        {
+          "type": "train",
+          "name": "Xorazm",
+          "duration": "16 soat",
+          "price_usd": 20,
+          "frequency": "Kuniga 1 marta (kechasi)"
+        }
+      ]
+    }
+  ]
+}

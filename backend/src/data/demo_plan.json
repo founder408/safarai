@@ -1,0 +1,157 @@
+{
+  "city": "Samarqand",
+  "days": 3,
+  "budget": "mid",
+  "estimated_total_cost_usd": 420,
+  "transport_tips": "Toshkentdan Afrosiyob tezkor poyezdi bilan 2 soat (~$12). Shahar ichida Yandex Go va piyoda sayr qulay. Registon atrofida 15 daqiqalik piyoda masofa.",
+  "general_tips": [
+    "Muzey va masjidlar uchun yengil, yopiq kiyim kiying — yelkalar va tizzalar yopiq bo'lsin.",
+    "Siab bozoriga ertalab boring — yangi non va ziravorlar uchun eng yaxshi vaqt.",
+    "Registon maydonida suratlar uchun tonggi 8:00–9:00 yoki kechki quyosh botishi ideal.",
+    "Naqd so'm (UZS) bozor va kichik do'konlar uchun; mehmonxonalarda karta qabul qilinadi.",
+    "2GIS yoki Yandex Maps ilovasini yuklab oling — ko'chalar nomlari ikki tilda."
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Registon va qadimiy markaz",
+      "morning": {
+        "time": "08:30 - 12:00",
+        "activity": "Registon maydoni",
+        "description": "Uchta madrasa — Ulug'bek, Sher-Dor va Tilla-Kori. UNESCO merosi, Samarqandning ramzi.",
+        "duration": "3.5 soat",
+        "price_usd": 8,
+        "tips": "Ertalab kam odam va yumshoq yorug'lik — biletni onlayn oldindan oling."
+      },
+      "afternoon": {
+        "time": "13:00 - 16:30",
+        "activity": "Bibi-Xonim masjidi va Siab bozori",
+        "description": "Buyuk masjid va rang-barang bozor — non, ziravorlar va hunarmandchilik buyumlari.",
+        "duration": "3 soat",
+        "price_usd": 15,
+        "tips": "Bozorda narxni savdolashish mumkin; surat olishdan oldin ruxsat so'rang."
+      },
+      "evening": {
+        "time": "17:00 - 19:30",
+        "activity": "Shah-i Zinda majmuasi",
+        "description": "Ko'k va firuza koshinlar bilan bezatilgan qabriston-mejmua — Timur davri me'morchiligi.",
+        "duration": "2.5 soat",
+        "price_usd": 6,
+        "tips": "Quyosh botishida koshinlar ayniqsa chiroyli ko'rinadi."
+      },
+      "hotel": {
+        "name": "Hotel Dilimah",
+        "rating": 4.5,
+        "price_usd_per_night": 55,
+        "stars": 4,
+        "amenities": ["Wi-Fi", "Nonushta", "Konditsioner", "Transfer"],
+        "distance_to_center": "Registonga 800 m — piyoda 10 daqiqa",
+        "description": "Qadimiy shahar markazida qulay o'rta sinf mehmonxona, nonushta bilan."
+      },
+      "restaurants": [
+        {
+          "name": "Karimbek",
+          "cuisine": "O'zbek milliy",
+          "rating": 4.5,
+          "price_usd": 10,
+          "must_try": ["palov", "shashlik", "somsa"],
+          "description": "Registon yaqinidagi an'anaviy taomlar."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Ulug'bek va ilm-fan merosi",
+      "morning": {
+        "time": "09:00 - 12:00",
+        "activity": "Ulug'bek rasadxonasi",
+        "description": "XV asr astronomiya markazi — buyuk olim Ulug'bek qurgan rasadxona va muzey.",
+        "duration": "3 soat",
+        "price_usd": 5,
+        "tips": "Bog'liq hududda sayr qilish uchun qulay poyabzal kiying."
+      },
+      "afternoon": {
+        "time": "13:00 - 16:00",
+        "activity": "Imam al-Buxoriy majmuasi",
+        "description": "Islom dunyosidagi muqaddas ziyoratgoh — zamonaviy me'moriy ansambl.",
+        "duration": "2.5 soat",
+        "price_usd": 0,
+        "tips": "Hijob va skrom kiyim talab qilinadi; bepul kirish."
+      },
+      "evening": {
+        "time": "17:00 - 20:00",
+        "activity": "Gur Amir maqbarasi",
+        "description": "Amir Temur va avlodlarining dafn joyi — gumbaz ostidagi ajoyib bezaklar.",
+        "duration": "2 soat",
+        "price_usd": 6,
+        "tips": "Kechki yoritishda maxsus atmosfera — foto uchun ruxsat cheklangan joylar bor."
+      },
+      "hotel": {
+        "name": "Hotel Dilimah",
+        "rating": 4.5,
+        "price_usd_per_night": 55,
+        "stars": 4,
+        "amenities": ["Wi-Fi", "Nonushta", "Konditsioner"],
+        "distance_to_center": "Markazga 800 m",
+        "description": "Ikkinchi tun — xuddi shu mehmonxona, qulay joylashuv."
+      },
+      "restaurants": [
+        {
+          "name": "Platan Restaurant",
+          "cuisine": "O'zbek / Yevropa",
+          "rating": 4.6,
+          "price_usd": 12,
+          "must_try": ["palov", "grill", "mahalliy choy"],
+          "description": "Bog' muhitida kechki ovqat — oilaviy va romantik."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Hunarmandchilik va xayrlashuv",
+      "morning": {
+        "time": "09:00 - 12:00",
+        "activity": "Konigil qog'ozi va hunarmandchilik",
+        "description": "Qadimiy qog'oz tayyorlash ustaxonasi va ipak atlas fabrikasiga tashrif.",
+        "duration": "3 soat",
+        "price_usd": 12,
+        "tips": "Qo'l bilan qog'oz yasash master-klassi uchun oldindan yoziling."
+      },
+      "afternoon": {
+        "time": "13:00 - 15:30",
+        "activity": "Samarqand vino zavodi (ixtiyoriy)",
+        "description": "Mahalliy uzum va vino degustatsiyasi — O'zbekiston vino an'anasi.",
+        "duration": "2.5 soat",
+        "price_usd": 18,
+        "tips": "Haydovchilik qilmang — taksi yoki gid bilan boring."
+      },
+      "evening": {
+        "time": "16:00 - 18:00",
+        "activity": "Xiyobon va sovg'alar",
+        "description": "So'nggi xaridlar: atlas, miniatura, ziravorlar. Aeroportga jo'nashga tayyorlanish.",
+        "duration": "2 soat",
+        "price_usd": 25,
+        "tips": "Aeroport uchun 1.5 soat oldin chiqing; yo'qolgan narsalar uchun pasport nusxasi saqlang."
+      },
+      "hotel": {
+        "name": "Hotel Dilimah",
+        "rating": 4.5,
+        "price_usd_per_night": 55,
+        "stars": 4,
+        "amenities": ["Wi-Fi", "Nonushta", "Bagaj saqlash"],
+        "distance_to_center": "Markazga 800 m",
+        "description": "Check-out dan keyin bagajni saqlash mumkin."
+      },
+      "restaurants": [
+        {
+          "name": "Samarkand Restaurant",
+          "cuisine": "Xalqaro / O'zbek",
+          "rating": 4.4,
+          "price_usd": 15,
+          "must_try": ["lag'mon", "manti", "mahalliy vino"],
+          "description": "Xayrlashuv kechki ovqati — yuqori darajadagi xizmat."
+        }
+      ]
+    }
+  ]
+}

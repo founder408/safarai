@@ -1,0 +1,106 @@
+{
+  "dataset_name": "safarai_tourism",
+  "dataset_id": "4054c18a542811f1a5287e868573b913",
+  "embedding_model": "text-embedding-3-small@OpenAI",
+  "seeded_at": "2026-05-20T09:14:49.560Z",
+  "cities": [
+    {
+      "id": "tashkent",
+      "name": "Toshkent"
+    },
+    {
+      "id": "samarkand",
+      "name": "Samarqand"
+    },
+    {
+      "id": "bukhara",
+      "name": "Buxoro"
+    },
+    {
+      "id": "khiva",
+      "name": "Xiva"
+    }
+  ],
+  "documents": [
+    {
+      "id": "4fe31abe542c11f187387e868573b913",
+      "name": "tashkent_attractions.txt",
+      "label": "Toshkent — attractions"
+    },
+    {
+      "id": "500edafb542c11f1a62a7e868573b913",
+      "name": "tashkent_hotels.txt",
+      "label": "Toshkent — hotels"
+    },
+    {
+      "id": "5039962b542c11f18ad17e868573b913",
+      "name": "tashkent_restaurants.txt",
+      "label": "Toshkent — restaurants"
+    },
+    {
+      "id": "506741fa542c11f19de77e868573b913",
+      "name": "tashkent_cultural_tips.txt",
+      "label": "Toshkent — cultural tips"
+    },
+    {
+      "id": "50961594542c11f189df7e868573b913",
+      "name": "samarkand_attractions.txt",
+      "label": "Samarqand — attractions"
+    },
+    {
+      "id": "50c189e1542c11f18ed57e868573b913",
+      "name": "samarkand_hotels.txt",
+      "label": "Samarqand — hotels"
+    },
+    {
+      "id": "50ea987d542c11f194f87e868573b913",
+      "name": "samarkand_restaurants.txt",
+      "label": "Samarqand — restaurants"
+    },
+    {
+      "id": "511549fc542c11f1b6e97e868573b913",
+      "name": "samarkand_cultural_tips.txt",
+      "label": "Samarqand — cultural tips"
+    },
+    {
+      "id": "513ea178542c11f1a3687e868573b913",
+      "name": "bukhara_attractions.txt",
+      "label": "Buxoro — attractions"
+    },
+    {
+      "id": "51695cad542c11f1a44d7e868573b913",
+      "name": "bukhara_hotels.txt",
+      "label": "Buxoro — hotels"
+    },
+    {
+      "id": "5194bb97542c11f191147e868573b913",
+      "name": "bukhara_restaurants.txt",
+      "label": "Buxoro — restaurants"
+    },
+    {
+      "id": "51bffde8542c11f1b0057e868573b913",
+      "name": "bukhara_cultural_tips.txt",
+      "label": "Buxoro — cultural tips"
+    },
+    {
+      "id": "51e99407542c11f19c327e868573b913",
+      "name": "khiva_attractions.txt",
+      "label": "Xiva — attractions"
+    },
+    {
+      "id": "52185f5c542c11f1a17f7e868573b913",
+      "name": "khiva_hotels.txt",
+      "label": "Xiva — hotels"
+    },
+    {
+      "id": "52449f5b542c11f1b9487e868573b913",
+      "name": "khiva_restaurants.txt",
+      "label": "Xiva — restaurants"
+    },
+    {
+      "id": "52733429542c11f1b11d7e868573b913",
+      "name": "khiva_cultural_tips.txt",
+      "label": "Xiva — cultural tips"
+    }
+  ]
+}

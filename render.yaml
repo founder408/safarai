@@ -1,0 +1,114 @@
+services:
+  # ─────────────────────────────────────────────
+  # 1. BACKEND  –  Node.js / Express  (Web Service)
+  # ─────────────────────────────────────────────
+  - type: web
+    name: safarai-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free          # starter | standard | pro
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: 3001
+
+      # ── AlemLLM ──────────────────────────────
+      - key: ALEMLLM_API_URL
+        value: https://llm.alem.ai/v1/chat/completions
+      - key: ALEMLLM_API_KEY
+        sync: false           # Render dashboard'dan qo'shiladi
+      - key: ALEMLLM_MODEL
+        value: gemma4
+
+      # ── RAGFlow ──────────────────────────────
+      - key: RAGFLOW_API_URL
+        sync: false
+      - key: RAGFLOW_API_KEY
+        sync: false
+      - key: RAGFLOW_EMAIL
+        sync: false
+      - key: RAGFLOW_PASSWORD
+        sync: false
+      - key: RAGFLOW_DATASET_ID
+        sync: false
+      - key: RAGFLOW_EMBEDDING_MODEL
+        value: text-embedding-3-small@OpenAI
+
+      # ── Langflow (ixtiyoriy) ─────────────────
+      - key: LANGFLOW_API_URL
+        sync: false
+      - key: LANGFLOW_FLOW_ID
+        sync: false
+      - key: LANGFLOW_API_KEY
+        sync: false
+
+      # ── PostgreSQL ───────────────────────────
+      - key: PG_HOST
+        fromDatabase:
+          name: safarai-db
+          property: host
+      - key: PG_PORT
+        fromDatabase:
+          name: safarai-db
+          property: port
+      - key: PG_DATABASE
+        fromDatabase:
+          name: safarai-db
+          property: database
+      - key: PG_USER
+        fromDatabase:
+          name: safarai-db
+          property: user
+      - key: PG_PASSWORD
+        fromDatabase:
+          name: safarai-db
+          property: password
+
+      # ── MinIO (ixtiyoriy) ────────────────────
+      - key: MINIO_ENDPOINT
+        sync: false
+      - key: MINIO_PORT
+        value: "443"
+      - key: MINIO_USE_SSL
+        value: "true"
+      - key: MINIO_ACCESS_KEY
+        sync: false
+      - key: MINIO_SECRET_KEY
+        sync: false
+      - key: MINIO_BUCKET
+        sync: false
+
+  # ─────────────────────────────────────────────
+  # 2. FRONTEND  –  React / Vite  (Static Site)
+  # ─────────────────────────────────────────────
+  - type: web
+    name: safarai-frontend
+    runtime: static
+    buildCommand: cd frontend && npm ci && npm run build
+    staticPublishPath: ./frontend/dist
+    pullRequestPreviewsEnabled: true
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: no-cache
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_URL
+        fromService:
+          name: safarai-backend
+          type: web
+          property: url      # Render avtomatik backend URL'ni to'ldiradi
+
+# ─────────────────────────────────────────────
+# 3. POSTGRESQL  –  Managed Database
+# ─────────────────────────────────────────────
+databases:
+  - name: safarai-db
+    plan: free             # free | starter | standard
+    databaseName: safarai
+    user: safarai_user
