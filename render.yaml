@@ -90,13 +90,12 @@ services:
     staticPublishPath: ./frontend/dist
     pullRequestPreviewsEnabled: true
     headers:
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
       - path: /*
         name: Cache-Control
-        value: no-cache
-    routes:
-      - type: rewrite
-        source: /*
-        destination: /index.html
+        value: no-cache, no-store, must-revalidate
     envVars:
       - key: VITE_API_URL
         sync: false          # Backend deploy bo'lgandan keyin dashboard'da to'ldiring:
