@@ -99,10 +99,8 @@ services:
         destination: /index.html
     envVars:
       - key: VITE_API_URL
-        fromService:
-          name: safarai-backend
-          type: web
-          property: url      # Render avtomatik backend URL'ni to'ldiradi
+        sync: false          # Backend deploy bo'lgandan keyin dashboard'da to'ldiring:
+                             # https://safarai-backend.onrender.com
 
 # ─────────────────────────────────────────────
 # 3. POSTGRESQL  –  Managed Database
